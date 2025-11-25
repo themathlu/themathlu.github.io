@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+a {
+  text-decoration: none;
+}
+ul, li {
+  list-style: none;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+h1, h2, h3, p {
+  margin: 0px;
+
+}
+.subtitulo {
+  font-size: 8rem;
+  text-transform: uppercase;
+  word-break: break-all;
+  max-width: 6ch;
+  line-height: 1;
+}

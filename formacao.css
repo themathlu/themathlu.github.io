@@ -1,0 +1,127 @@
+.formacao {
+  background: #121212;
+  color: #ffffff;
+}
+.formacao-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  padding: 40px 20px;
+  gap: 100px;
+  position: relative;
+}
+.formacao-container::after {
+content:"";
+display: block;
+position: absolute;
+width: 130px;
+height: 125px;
+background: url("../img/detalhe.svg") no-repeat;
+bottom: -50px;
+left: 20px;
+}
+.formacao .subtitulo {
+  color: #000000;
+}
+.formacao-texto {
+  font-size: 1.5rem;
+  max-width: 40ch;
+  line-height: 1.33;
+  color: #a3a3a3;
+}
+.formacao-texto strong {
+  color: #ffffff;
+}
+.faculdade-lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 20px 40px;
+}
+.faculdade {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  background: #000000;
+  padding: 20px;
+}
+.faculdade-tipo {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  color: #a3a3a3;
+  margin-bottom: 10px;
+}
+.faculdade-curso {
+  font-size: 1.125rem;
+  line-height: 1.4;
+  margin: 10px 30px 40px 0;
+  color: #ffffff;
+  position: relative;
+}
+.faculdade-instituicao {
+  color: #a3a3a3;
+}
+.faculdade-curso::before {
+  content: "";
+  display: block;
+  width: 4px;
+  height: 20px;
+  background: linear-gradient(#b629f8, #800add);
+  position: absolute;
+  left: -25px;
+  top: 5px;
+}
+.extra-form h3 {
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: #8f8f8f;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+  position: relative;
+}
+.extra-form h3::before {
+  display: block;
+  content: "";
+  width: 24px;
+  height: 24px;
+
+  position: absolute;
+  left: -36px;
+  top: -4px;
+}
+.cursos h3::before {
+  background: url("../img/cursos.svg") no-repeat;
+}
+.Idiomas h3::before {
+  background: url("../img/cursos.svg") no-repeat;
+}
+.extra-form li {
+  font-size: 1.125rem;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+.extra-form span {
+  color: #8f8f8f;
+}
+.cursos li {
+ display: flex;
+justify-content: space-between;
+}
+@media (max-width: 800px) {
+  .formacao-container {
+    grid-template-columns: 1fr;
+    padding: 60px 20px;
+    gap: 40px;
+  }
+  .formacao .subtitulo {
+    color: #ffff;
+  }
+  .formacao-texto {
+    font-size: 1.25rem;
+  }
+  .formacao-extra h3::before {
+    position: initial;
+    margin-bottom: 10px;
+  }
+}
